@@ -1,0 +1,7 @@
+@EndUserText.label: 'S4A Discovery Extractor Service'
+define service ZUI_S4A_DISCOVERY {
+  expose ZC_S4A_COMPANYCODE     as CompanyCode;
+  expose ZC_S4A_PLANT           as Plant;
+  expose ZC_S4A_STORAGELOCATION as StorageLocation;
+}
+

@@ -1,0 +1,13 @@
+@EndUserText.label: 'S4A Discovery Company Code Authorization'
+@MappingRole: true
+define role ZR_S4A_DISCOVERY {
+  grant select on ZI_S4A_COMPANYCODE
+    where CompanyCode = aspect pfcg_auth( F_BKPF_BUK, BUKRS, ACTVT = '03' );
+
+  grant select on ZI_S4A_PLANT
+    where CompanyCode = aspect pfcg_auth( F_BKPF_BUK, BUKRS, ACTVT = '03' );
+
+  grant select on ZI_S4A_STORAGELOCATION
+    where CompanyCode = aspect pfcg_auth( F_BKPF_BUK, BUKRS, ACTVT = '03' );
+}
+
